@@ -1,0 +1,149 @@
+/* ==========================================
+   Khmer Learning Platform - Clear Menu & Soft Background
+   ========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 1. ផ្ទៃខាងក្រោយជារូបភាពសាមញ្ញ (ស្លឹកឈើ/ធម្មជាតិ) + ស្រទាប់ស្រាលងាយមើល */
+body {
+  font-family: "Khmer OS", "Khmer OS Battambang", "Segoe UI", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #0f172a;
+  min-height: 100vh;
+  padding: 24px;
+  /* អ្នកអាចប្តូរ URL រូបភាពនេះទៅជារូបអង្គរវត្ត ឬ file រូបភាពក្នុង folder របស់អ្នកបាន ដូចជា url('angkor.jpg') */
+  background-image:
+    linear-gradient(rgba(244, 248, 252, 0.86), rgba(235, 242, 249, 0.88)),
+    url("https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* 2. ចំណងជើងធំៗ ស្អាត និងច្បាស់ */
+h1,
+h2,
+h3 {
+  font-family: "Khmer OS Muol Light", "Khmer OS", "Segoe UI", Arial, sans-serif;
+  letter-spacing: 0.4px;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  line-height: 1.45;
+  color: #fef08a;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  line-height: 1.5;
+  color: #1e3a8a;
+  margin: 18px 0 10px;
+}
+
+h3 {
+  font-size: clamp(1.15rem, 1.9vw, 1.45rem);
+  line-height: 1.5;
+  color: #1e3a8a;
+  margin: 14px 0 8px;
+}
+
+/* 3. Header & ម៉ឺនុយ (Home, Writing, Listening, Speaking, Grammar, Spelling) */
+header {
+  max-width: 1080px;
+  margin: 0 auto 24px auto;
+  background: linear-gradient(135deg, #1e3a8a 0%, #b82368 100%);
+  color: #ffffff;
+  padding: 28px 24px 22px;
+  border-radius: 16px;
+  border-bottom: 4px solid #facc15;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.16);
+  text-align: center;
+}
+
+header p {
+  color: #f8fafc;
+  font-size: 1.08rem;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+nav {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ពង្រីកអក្សរម៉ឺនុយ និងដាក់ពណ៌មាស/ស ឱ្យមើលឃើញច្បាស់ល្អ */
+nav ul li a {
+  display: inline-block;
+  font-family: "Khmer OS", "Segoe UI", Arial, sans-serif;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #e75a5a;
+  text-decoration: none;
+  padding: 9px 20px;
+  border-radius: 999px;
+  background-color: rgba(81, 119, 209, 0.45);
+  border: 1.5px solid rgba(254, 240, 138, 0.65);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+  transition: all 0.25s ease;
+}
+
+nav ul li a:hover {
+  background-color: #facc15;
+  border-color: #facc15;
+  color: #dbdce0;
+  text-shadow: none;
+  transform: translateY(-2px);
+}
+
+/* 4. អត្ថបទ ប្រអប់ និងតារាង ឱ្យអក្សរធំ និងស្រួលអាន */
+p {
+  font-size: 1.12rem;
+  margin-bottom: 14px;
+  color: #3261cf;
+}
+
+.answer-box {
+  background-color: rgba(255, 251, 235, 0.96);
+  border-left: 5px solid #d97706;
+  padding: 16px 20px;
+  margin: 18px 0;
+  border-radius: 10px;
+  color: #451a03;
+  font-size: 1.08rem;
+  box-shadow: 0 4px 12px rgba(217, 119, 6, 0.1);
+}
+
+table {
+  border-collapse: collapse;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
+th,
+td {
+  padding: 10px 14px;
+  border: 1px solid #cbd5e1;
+  font-size: 1.05rem;
+  font-family: "Khmer OS", "Segoe UI", Arial, sans-serif;
+}
